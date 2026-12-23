@@ -466,17 +466,22 @@ export default function Contact() {
           align-items: center;
           gap: 1rem;
           padding: 1rem;
-          border-radius: var(--radius-md);
-          background: rgba(15, 23, 42, 0.03);
-          border: 1px solid rgba(15, 23, 42, 0.08);
+          border-radius: 18px;
+          background: rgba(255, 255, 255, 0.48);
+          border: 1px solid rgba(255, 255, 255, 0.76);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
           position: relative;
         }
 
         .detail-icon-box {
-          width: 44px;
-          height: 44px;
-          border-radius: 12px;
-          background: rgba(124, 92, 252, 0.08);
+          width: 46px;
+          height: 46px;
+          border-radius: 14px;
+          background: rgba(255, 255, 255, 0.68);
+          border: 1px solid rgba(255, 255, 255, 0.88);
+          box-shadow:
+            0 6px 14px -6px rgba(56, 139, 212, 0.2),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -580,12 +585,13 @@ export default function Contact() {
         }
 
         .social-icon-btn {
-          width: 40px;
-          height: 40px;
-          border-radius: 10px;
-          background: rgba(15, 23, 42, 0.04);
-          border: 1px solid rgba(15, 23, 42, 0.08);
-          color: #1E293B;
+          width: 42px;
+          height: 42px;
+          border-radius: 14px;
+          background: rgba(255, 255, 255, 0.56);
+          border: 1px solid rgba(255, 255, 255, 0.82);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+          color: #0F172A;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -631,16 +637,16 @@ export default function Contact() {
         }
 
         .form-input, .form-textarea {
-          background: rgba(255, 255, 255, 0.95);
-          border: 1px solid rgba(15, 23, 42, 0.2);
-          border-radius: var(--radius-md);
-          padding: 0.75rem 1rem;
+          background: rgba(255, 255, 255, 0.62);
+          border: 1px solid rgba(255, 255, 255, 0.85);
+          border-radius: 16px;
+          padding: 0.8rem 1.05rem;
           color: #0F172A;
           font-weight: 500;
           font-size: 0.95rem;
-          transition: border-color 0.2s ease, box-shadow 0.2s ease;
+          transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
           outline: none;
-          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+          box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04), 0 2px 6px rgba(56, 139, 212, 0.06);
         }
 
         .form-input::placeholder, .form-textarea::placeholder {
@@ -706,13 +712,15 @@ export default function Contact() {
         }
 
         .modal-card {
-          background: #FFFFFF;
-          border: 1px solid rgba(124, 92, 252, 0.3);
-          border-radius: var(--radius-lg);
+          background: var(--lg-bg-hover);
+          border: 1.5px solid var(--lg-border);
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
+          border-radius: 28px;
           padding: 2rem;
           max-width: 480px;
           width: 100%;
-          box-shadow: 0 25px 60px rgba(15, 23, 42, 0.2);
+          box-shadow: var(--lg-shadow-hover);
           color: #0F172A;
         }
 

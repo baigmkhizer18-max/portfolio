@@ -266,16 +266,18 @@ export default function Hero({ currentTheme = 'gothic' }) {
           display: inline-flex;
           align-items: center;
           gap: 0.6rem;
-          padding: 0.45rem 1.1rem;
+          padding: 0.5rem 1.2rem;
           border-radius: var(--radius-full);
-          background: rgba(124, 92, 252, 0.08);
-          border: 1px solid rgba(124, 92, 252, 0.25);
+          background: var(--lg-bg);
+          border: 1px solid var(--lg-border);
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
           font-family: var(--font-mono);
           font-size: 0.82rem;
-          color: #6D28D9;
+          color: #0369A1;
           font-weight: 600;
           margin-bottom: 1.5rem;
-          box-shadow: 0 2px 10px rgba(124, 92, 252, 0.08);
+          box-shadow: var(--lg-shadow);
         }
 
         .badge-pulse-dot {
@@ -365,15 +367,19 @@ export default function Hero({ currentTheme = 'gothic' }) {
           display: inline-flex;
           align-items: center;
           gap: 0.45rem;
-          padding: 0.4rem 0.95rem;
-          border-radius: var(--radius-sm);
-          background: rgba(255, 255, 255, 0.92);
-          border: 1px solid rgba(15, 23, 42, 0.1);
+          padding: 0.45rem 1rem;
+          border-radius: var(--radius-full);
+          background: var(--lg-bg);
+          border: 1px solid var(--lg-border);
+          backdrop-filter: blur(18px) saturate(160%);
+          -webkit-backdrop-filter: blur(18px) saturate(160%);
           font-family: var(--font-mono);
           font-size: 0.8rem;
-          font-weight: 500;
-          color: #334155;
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+          font-weight: 600;
+          color: #0F172A;
+          box-shadow:
+            0 8px 20px -10px rgba(56, 139, 212, 0.25),
+            inset 0 1px 1px rgba(255, 255, 255, 0.92);
         }
 
         .hero-cta-group {
@@ -402,36 +408,40 @@ export default function Hero({ currentTheme = 'gothic' }) {
 
         .profile-glow-ring {
           position: absolute;
-          inset: -15px;
-          border-radius: 28px;
-          background: linear-gradient(135deg, rgba(124, 92, 252, 0.4) 0%, rgba(0, 212, 255, 0.3) 100%);
-          filter: blur(24px);
-          opacity: 0.75;
+          inset: -18px;
+          border-radius: 34px;
+          background: linear-gradient(135deg, rgba(125, 211, 252, 0.55) 0%, rgba(186, 230, 253, 0.45) 50%, rgba(165, 243, 252, 0.4) 100%);
+          filter: blur(28px);
+          opacity: 0.8;
           z-index: 0;
           animation: ambientSpin 10s ease-in-out infinite alternate;
         }
 
         @keyframes ambientSpin {
-          0% { transform: scale(0.98); opacity: 0.6; }
-          100% { transform: scale(1.03); opacity: 0.85; }
+          0% { transform: scale(0.98); opacity: 0.65; }
+          100% { transform: scale(1.03); opacity: 0.9; }
         }
 
         .profile-frame {
           position: relative;
           z-index: 1;
-          background: #FFFFFF;
-          border: 1px solid rgba(226, 232, 240, 0.9);
-          border-radius: 24px;
+          background: var(--lg-bg);
+          border: 1.5px solid var(--lg-border);
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
+          border-radius: 28px;
           overflow: hidden;
-          box-shadow: 0 20px 45px rgba(15, 23, 42, 0.1);
+          box-shadow: var(--lg-shadow-hover);
+          padding: 10px;
         }
 
         .profile-img-container {
           position: relative;
           width: 100%;
-          height: 380px;
+          height: 368px;
           background: #080B12;
           overflow: hidden;
+          border-radius: 20px;
         }
 
         .profile-avatar-img {
@@ -523,33 +533,36 @@ export default function Hero({ currentTheme = 'gothic' }) {
           display: flex;
           align-items: center;
           gap: 0.45rem;
-          padding: 0.5rem 0.95rem;
+          padding: 0.5rem 1rem;
           border-radius: var(--radius-full);
-          background: rgba(255, 255, 255, 0.95);
-          border: 1px solid rgba(15, 23, 42, 0.1);
-          backdrop-filter: blur(10px);
+          background: linear-gradient(145deg, rgba(248, 252, 255, 0.82) 0%, rgba(224, 242, 254, 0.68) 100%);
+          border: 1px solid rgba(255, 255, 255, 0.88);
+          backdrop-filter: blur(18px) saturate(165%);
+          -webkit-backdrop-filter: blur(18px) saturate(165%);
           font-family: var(--font-mono);
           font-size: 0.75rem;
           font-weight: 600;
           color: #0F172A;
-          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+          box-shadow:
+            0 10px 24px -8px rgba(56, 139, 212, 0.28),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
           z-index: 3;
         }
 
         .badge-top-right {
-          top: 16px;
-          right: 16px;
+          top: 22px;
+          right: 22px;
         }
 
         .badge-bottom-left {
-          bottom: 74px;
-          left: 16px;
+          bottom: 78px;
+          left: 22px;
         }
 
         .profile-card-footer {
-          padding: 1rem 1.25rem;
-          background: rgba(255, 255, 255, 0.95);
-          border-top: 1px solid rgba(15, 23, 42, 0.08);
+          padding: 0.9rem 1rem 0.4rem 1rem;
+          background: transparent;
+          border-top: none;
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -592,13 +605,15 @@ export default function Hero({ currentTheme = 'gothic' }) {
         }
 
         .modal-card {
-          background: #FFFFFF;
-          border: 1px solid rgba(124, 92, 252, 0.3);
-          border-radius: var(--radius-lg);
+          background: var(--lg-bg-hover);
+          border: 1.5px solid var(--lg-border);
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
+          border-radius: 28px;
           padding: 2rem;
           max-width: 480px;
           width: 100%;
-          box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+          box-shadow: var(--lg-shadow-hover);
           color: #0F172A;
         }
 

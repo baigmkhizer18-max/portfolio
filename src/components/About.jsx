@@ -149,15 +149,20 @@ export default function About() {
         .quick-facts-grid {
           display: grid;
           grid-template-columns: repeat(2, 1fr);
-          gap: 1rem;
+          gap: 0.85rem;
           padding-top: 1.5rem;
-          border-top: 1px solid rgba(15, 23, 42, 0.08);
+          border-top: 1px solid rgba(14, 116, 144, 0.14);
         }
 
         .fact-item {
           display: flex;
           flex-direction: column;
           gap: 0.2rem;
+          padding: 0.75rem 0.95rem;
+          border-radius: 16px;
+          background: rgba(255, 255, 255, 0.45);
+          border: 1px solid rgba(255, 255, 255, 0.72);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
         }
 
         .fact-label {
@@ -195,10 +200,13 @@ export default function About() {
         }
 
         .pillar-icon-box {
-          padding: 0.75rem;
-          border-radius: 12px;
-          background: rgba(124, 92, 252, 0.08);
-          border: 1px solid rgba(124, 92, 252, 0.16);
+          padding: 0.8rem;
+          border-radius: 16px;
+          background: rgba(255, 255, 255, 0.62);
+          border: 1px solid rgba(255, 255, 255, 0.85);
+          box-shadow:
+            0 6px 16px -6px rgba(56, 139, 212, 0.2),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
           display: flex;
           align-items: center;
           justify-content: center;

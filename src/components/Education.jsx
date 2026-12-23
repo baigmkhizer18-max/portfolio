@@ -143,12 +143,14 @@ export default function Education() {
         }
 
         .edu-icon-wrapper {
-          width: 52px;
-          height: 52px;
-          border-radius: 14px;
-          background: rgba(255, 255, 255, 0.9);
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-          border: 1px solid;
+          width: 54px;
+          height: 54px;
+          border-radius: 18px;
+          background: rgba(255, 255, 255, 0.68);
+          box-shadow:
+            0 8px 18px -8px rgba(56, 139, 212, 0.24),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
+          border: 1px solid rgba(255, 255, 255, 0.85);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -158,11 +160,12 @@ export default function Education() {
           font-family: var(--font-mono);
           font-size: 0.75rem;
           font-weight: 600;
-          color: #1E293B;
-          background: rgba(15, 23, 42, 0.04);
-          padding: 0.35rem 0.85rem;
+          color: #0369A1;
+          background: rgba(255, 255, 255, 0.56);
+          padding: 0.38rem 0.9rem;
           border-radius: var(--radius-full);
-          border: 1px solid rgba(15, 23, 42, 0.1);
+          border: 1px solid rgba(255, 255, 255, 0.8);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
         }
 
         .edu-institution {
@@ -193,12 +196,13 @@ export default function Education() {
           gap: 0.4rem;
           font-family: var(--font-mono);
           font-size: 0.78rem;
-          padding: 0.35rem 0.75rem;
-          border-radius: var(--radius-sm);
-          background: rgba(15, 23, 42, 0.04);
-          border: 1px solid rgba(15, 23, 42, 0.1);
+          padding: 0.38rem 0.8rem;
+          border-radius: var(--radius-full);
+          background: rgba(255, 255, 255, 0.52);
+          border: 1px solid rgba(255, 255, 255, 0.78);
           color: #1E293B;
           font-weight: 600;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
         }
 
         .grade-pill {
@@ -236,12 +240,12 @@ export default function Education() {
           font-family: var(--font-mono);
           font-size: 0.75rem;
           color: #0F172A;
-          background: rgba(255, 255, 255, 0.95);
-          padding: 0.25rem 0.65rem;
-          border-radius: 6px;
-          border: 1px solid rgba(15, 23, 42, 0.08);
-          box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
-          font-weight: 500;
+          background: rgba(255, 255, 255, 0.62);
+          padding: 0.3rem 0.75rem;
+          border-radius: var(--radius-full);
+          border: 1px solid rgba(255, 255, 255, 0.82);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+          font-weight: 600;
         }
 
         @media (max-width: 900px) {

@@ -147,13 +147,17 @@ export default function Showcase() {
           overflow: hidden;
           width: 100%;
           max-width: 900px;
-          border-radius: 24px;
-          background: radial-gradient(
-            circle at center,
-            rgba(124, 92, 252, 0.04) 0%,
-            rgba(0, 212, 255, 0.02) 40%,
-            transparent 70%
+          border-radius: 30px;
+          background: linear-gradient(
+            145deg,
+            rgba(244, 250, 255, 0.42) 0%,
+            rgba(224, 242, 254, 0.28) 55%,
+            rgba(240, 249, 255, 0.36) 100%
           );
+          border: 1px solid rgba(255, 255, 255, 0.65);
+          backdrop-filter: blur(18px) saturate(150%);
+          -webkit-backdrop-filter: blur(18px) saturate(150%);
+          box-shadow: var(--lg-shadow);
         }
 
         .showcase-hint {
@@ -162,12 +166,16 @@ export default function Showcase() {
           gap: 0.5rem;
           margin-top: 1.25rem;
           font-size: 0.8rem;
-          color: #64748B;
+          color: #0F172A;
           font-family: 'JetBrains Mono', monospace;
-          background: rgba(15, 23, 42, 0.04);
-          padding: 6px 16px;
+          font-weight: 500;
+          background: var(--lg-bg);
+          padding: 8px 18px;
           border-radius: 9999px;
-          border: 1px solid rgba(15, 23, 42, 0.08);
+          border: 1px solid var(--lg-border);
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
+          box-shadow: var(--lg-shadow);
         }
       `}</style>
     </section>

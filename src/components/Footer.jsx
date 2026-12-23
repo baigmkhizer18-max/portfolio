@@ -100,9 +100,16 @@ export default function Footer() {
 
       <style>{`
         .footer-wrapper {
-          background: rgba(255, 255, 255, 0.9);
-          backdrop-filter: blur(12px);
-          border-top: 1px solid rgba(15, 23, 42, 0.08);
+          background: linear-gradient(
+            165deg,
+            rgba(244, 250, 255, 0.76) 0%,
+            rgba(224, 242, 254, 0.62) 60%,
+            rgba(240, 249, 255, 0.7) 100%
+          );
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
+          border-top: 1.5px solid rgba(255, 255, 255, 0.82);
+          box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.92), 0 -10px 30px rgba(56, 139, 212, 0.12);
           padding: 5rem 0 2rem 0;
           position: relative;
         }
@@ -206,13 +213,14 @@ export default function Footer() {
           display: inline-flex;
           align-items: center;
           gap: 0.5rem;
-          padding: 0.4rem 0.85rem;
+          padding: 0.45rem 0.95rem;
           border-radius: var(--radius-full);
-          background: rgba(124, 92, 252, 0.08);
-          border: 1px solid rgba(124, 92, 252, 0.2);
+          background: rgba(255, 255, 255, 0.58);
+          border: 1px solid rgba(255, 255, 255, 0.85);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92);
           font-family: var(--font-mono);
           font-size: 0.74rem;
-          color: #6D28D9;
+          color: #0369A1;
           font-weight: 600;
           margin-top: 0.5rem;
         }

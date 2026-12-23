@@ -242,12 +242,13 @@ export default function Skills() {
           flex-wrap: wrap;
           justify-content: center;
           gap: 0.5rem;
-          background: rgba(255, 255, 255, 0.9);
-          padding: 0.4rem;
+          background: var(--lg-bg);
+          padding: 0.45rem;
           border-radius: var(--radius-full);
-          border: 1px solid rgba(15, 23, 42, 0.1);
-          backdrop-filter: blur(10px);
-          box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+          border: 1px solid var(--lg-border);
+          backdrop-filter: var(--lg-blur);
+          -webkit-backdrop-filter: var(--lg-blur);
+          box-shadow: var(--lg-shadow);
         }
 
         .skill-tab-btn {
@@ -307,15 +308,18 @@ export default function Skills() {
         }
 
         .skill-icon-bubble {
-          width: 48px;
-          height: 48px;
-          border-radius: 12px;
+          width: 50px;
+          height: 50px;
+          border-radius: 16px;
           display: flex;
           align-items: center;
           justify-content: center;
-          border: 1px solid;
-          transition: transform 0.2s ease;
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+          border: 1px solid rgba(255, 255, 255, 0.85);
+          background: rgba(255, 255, 255, 0.65);
+          transition: transform 0.25s ease;
+          box-shadow:
+            0 6px 16px -6px rgba(56, 139, 212, 0.22),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
         }
 
         .skill-card:hover .skill-icon-bubble {
@@ -325,11 +329,12 @@ export default function Skills() {
         .skill-category-pill {
           font-family: var(--font-mono);
           font-size: 0.7rem;
-          color: #1E293B;
-          background: rgba(15, 23, 42, 0.04);
-          padding: 0.25rem 0.65rem;
+          color: #0369A1;
+          background: rgba(255, 255, 255, 0.58);
+          padding: 0.28rem 0.75rem;
           border-radius: var(--radius-full);
-          border: 1px solid rgba(15, 23, 42, 0.1);
+          border: 1px solid rgba(255, 255, 255, 0.8);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
           font-weight: 600;
         }
 

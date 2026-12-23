@@ -50,7 +50,7 @@ export default function Projects() {
         </div>
 
         {/* Informative Developer Status Banner */}
-        <div className="projects-status-banner">
+        <div className="glass-card projects-status-banner">
           <div className="banner-icon-col">
             <Clock size={28} color="#00D4FF" />
           </div>
@@ -126,24 +126,23 @@ export default function Projects() {
         }
 
         .projects-status-banner {
-          background: rgba(255, 255, 255, 0.85);
-          border: 1px solid rgba(124, 92, 252, 0.25);
           border-radius: var(--radius-lg);
           padding: 1.75rem 2rem;
           display: flex;
           gap: 1.5rem;
           align-items: center;
           margin-bottom: 3.5rem;
-          backdrop-filter: blur(12px);
-          box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
         }
 
         .banner-icon-col {
-          width: 56px;
-          height: 56px;
-          border-radius: 14px;
-          background: rgba(124, 92, 252, 0.08);
-          border: 1px solid rgba(124, 92, 252, 0.2);
+          width: 58px;
+          height: 58px;
+          border-radius: 18px;
+          background: rgba(255, 255, 255, 0.68);
+          border: 1px solid rgba(255, 255, 255, 0.88);
+          box-shadow:
+            0 8px 20px -8px rgba(56, 139, 212, 0.25),
+            inset 0 1px 1px rgba(255, 255, 255, 0.95);
           display: flex;
           align-items: center;
           justify-content: center;
@@ -175,23 +174,16 @@ export default function Projects() {
           overflow: hidden;
           display: flex;
           flex-direction: column;
-          background: rgba(255, 255, 255, 0.85);
-          border: 1px dashed rgba(15, 23, 42, 0.2);
-          box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
-          transition: all 0.3s ease;
         }
 
         .project-placeholder-card:hover {
-          border-color: rgba(124, 92, 252, 0.5);
-          border-style: solid;
           transform: translateY(-5px);
-          box-shadow: 0 16px 36px rgba(124, 92, 252, 0.12);
         }
 
         .card-wireframe-header {
           padding: 0.9rem 1.25rem;
-          background: rgba(248, 250, 252, 0.95);
-          border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+          background: rgba(255, 255, 255, 0.42);
+          border-bottom: 1px solid rgba(255, 255, 255, 0.65);
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -220,12 +212,17 @@ export default function Projects() {
 
         .wireframe-body {
           height: 180px;
-          background: radial-gradient(circle at center, #F8FAFC 0%, #E2E8F0 100%);
+          background: linear-gradient(
+            145deg,
+            rgba(224, 242, 254, 0.55) 0%,
+            rgba(240, 249, 255, 0.35) 60%,
+            rgba(186, 230, 253, 0.42) 100%
+          );
           display: flex;
           align-items: center;
           justify-content: center;
           position: relative;
-          border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+          border-bottom: 1px solid rgba(255, 255, 255, 0.65);
         }
 
         .wireframe-blueprint-art {
@@ -313,11 +310,12 @@ export default function Projects() {
         .project-tag {
           font-family: var(--font-mono);
           font-size: 0.72rem;
-          padding: 0.25rem 0.6rem;
-          border-radius: 6px;
-          background: rgba(15, 23, 42, 0.04);
-          color: #1E293B;
-          border: 1px solid rgba(15, 23, 42, 0.1);
+          padding: 0.28rem 0.72rem;
+          border-radius: var(--radius-full);
+          background: rgba(255, 255, 255, 0.56);
+          color: #0F172A;
+          border: 1px solid rgba(255, 255, 255, 0.8);
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
           font-weight: 600;
         }
 
